@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serigne Saliou DIENG — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">SS<span class="dot">.</span>D</span>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">À propos</a>
+      <a href="#skills" class="mobile-link">Compétences</a>
+      <a href="#projects" class="mobile-link">Projets</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Étudiant en Informatique · Dakar, Sénégal</p>
+      <h1 class="hero-name">
+        <span id="typed-name"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-tagline">Développeur Web &amp; Administrateur Systèmes Linux</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn-ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="code-card">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="c-kw">const</span> dev = {
+  <span class="c-str">nom</span>: <span class="c-val">"Serigne Saliou"</span>,
+  <span class="c-str">stack</span>: [<span class="c-val">"HTML/CSS"</span>, <span class="c-val">"JS"</span>,
+          <span class="c-val">"PHP"</span>, <span class="c-val">"MySQL"</span>],
+  <span class="c-str">os</span>: <span class="c-val">"Linux Ubuntu"</span>,
+  <span class="c-str">passion</span>: <span class="c-val">"Build &amp; Learn"</span>
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Défiler</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">01 — À propos</div>
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <div class="about-photo-placeholder">
+            <div class="initials">SSD</div>
+          </div>
+          <div class="about-badge">
+            <span>🎓</span> UNCHK
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">Passionné de technologie,<br>ancré dans la rigueur.</h2>
+          <p>Je suis <strong>Serigne Saliou DIENG</strong>, étudiant en Informatique à l'Université du Numérique de Cheikh Ahmadou Khadim (UNCHK), basée à Dakar. Mon parcours couvre le développement web, l'administration de systèmes Linux, les bases de données relationnelles et la programmation orientée objet.</p>
+          <p>Autonome et curieux, j'aime construire des solutions concrètes : applications de gestion, serveurs configurés from scratch, ou outils collaboratifs. Je maîtrise aussi bien l'environnement Windows (Active Directory) que Linux (SSH, BIND9, Apache, Nginx).</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projets réalisés</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Années d'étude</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">02 — Compétences</div>
+      <h2 class="section-title centered">Ce que je maîtrise</h2>
+      <div class="skills-layout">
+        <div class="skills-bars">
+          <h3 class="skills-group-title">Développement</h3>
+          <div class="skill-item" data-level="85">
+            <div class="skill-meta"><span>HTML / CSS</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:85%"></div></div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-meta"><span>JavaScript</span><span class="skill-pct">70%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:70%"></div></div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-meta"><span>PHP</span><span class="skill-pct">65%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:65%"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-meta"><span>Python</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:75%"></div></div>
+          </div>
+          <div class="skill-item" data-level="60">
+            <div class="skill-meta"><span>Java</span><span class="skill-pct">60%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:60%"></div></div>
+          </div>
+        </div>
+        <div class="skills-bars">
+          <h3 class="skills-group-title">Systèmes &amp; BDD</h3>
+          <div class="skill-item" data-level="80">
+            <div class="skill-meta"><span>Linux / Ubuntu Server</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:80%"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-meta"><span>MySQL / SQL</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:75%"></div></div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-meta"><span>Git / GitHub</span><span class="skill-pct">70%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:70%"></div></div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-meta"><span>Apache / Nginx</span><span class="skill-pct">65%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:65%"></div></div>
+          </div>
+          <div class="skill-item" data-level="60">
+            <div class="skill-meta"><span>Active Directory</span><span class="skill-pct">60%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="--target:60%"></div></div>
+          </div>
+        </div>
+        <div class="tags-section">
+          <h3 class="skills-group-title">Outils &amp; Environnements</h3>
+          <div class="tag-cloud">
+            <span class="tag">VMware</span>
+            <span class="tag">phpMyAdmin</span>
+            <span class="tag">PuTTY</span>
+            <span class="tag">WinSCP</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">BIND9</span>
+            <span class="tag">SSH</span>
+            <span class="tag">DHCP</span>
+            <span class="tag">DNS</span>
+            <span class="tag">Bootstrap 5</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Cockpit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projets</div>
+      <h2 class="section-title centered">Mes réalisations</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <span class="project-tag">Web App</span>
+            <div class="project-links">
+              <a href="https://github.com/Dieng1967/Gestion_Ticket_JOJ" target="_blank" class="icon-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Gestion Ticket JOJ</h3>
+          <p class="project-desc">Application web de gestion de tickets d'incidents (JOI — Journalisation et Organisation des Incidents). Single-page app en vanilla HTML/CSS/JS avec système de suivi complet des tickets.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Linux</span>
+          </div>
+          <h3 class="project-name">Projet Linux 1A</h3>
+          <p class="project-desc">Configuration complète d'un serveur Ubuntu : SSH par clé (PuTTY/PuTTYgen), DHCP, DNS (BIND9), Apache, Nginx et Cockpit. Déploiement sur VMware avec réseau Host-Only.</p>
+          <div class="project-tech">
+            <span>Ubuntu Server</span><span>BIND9</span><span>Nginx</span><span>SSH</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Python</span>
+          </div>
+          <h3 class="project-name">Gestion de Stock</h3>
+          <p class="project-desc">Application Python multi-fichiers de gestion de stocks et d'inventaire avec modélisation orientée objet (classes Produit, Article, Stock) et interface console interactive.</p>
+          <div class="project-tech">
+            <span>Python</span><span>POO</span><span>Multi-fichiers</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Documentation</span>
+          </div>
+          <h3 class="project-name">Guide Git/GitHub</h3>
+          <p class="project-desc">Guide pédagogique de 13+ pages destiné aux étudiants en informatique, couvrant les bases de Git, GitHub, branches et bonnes pratiques — rédigé en français avec exemples illustrés.</p>
+          <div class="project-tech">
+            <span>Git</span><span>GitHub</span><span>Documentation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <h2 class="section-title centered">Travaillons ensemble</h2>
+      <p class="contact-intro">Tu as un projet, une opportunité de stage ou simplement envie d'échanger ? Je suis disponible.</p>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <a href="mailto:serigne.dieng@etudiant.unchk.edu.sn" class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">serigne.dieng@etudiant.unchk.edu.sn</div>
+            </div>
+          </a>
+          <a href="https://github.com/Dieng1967" target="_blank" class="contact-item">
+            <div class="contact-icon">⌥</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">github.com/Dieng1967</div>
+            </div>
+          </a>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-label">Localisation</div>
+              <div class="contact-value">Dakar, Sénégal</div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nom</label>
+              <input type="text" id="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Envoyer le message →</button>
+          <div id="form-success" class="form-success" style="display:none">✓ Message envoyé ! Je vous réponds sous 48h.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="nav-logo">SS<span class="dot">.</span>D</span>
+      <p>© 2025 Serigne Saliou DIENG — UNCHK, Dakar</p>
+      <a href="https://github.com/Dieng1967" target="_blank" class="footer-gh">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
